@@ -1,0 +1,12 @@
+[logging]
+# DEBUG < PERF < INFO < WARNING < ERROR < CRITICAL
+level = "INFO"
+
+[orientation]
+input_dir = "data/input"
+output_dir = "data/output"
+# Radial band analysed, as fractions of the detected rim radius; keep it on the insert face
+band_inner_ratio = 0.1
+band_outer_ratio = 0.8
+# Max face center offset in pixels searched around the rim center
+center_search_px = 6.0
